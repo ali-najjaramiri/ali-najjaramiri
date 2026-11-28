@@ -1,24 +1,10 @@
-- 🔭 I’m currently working on silicon photonics device design by using state-of-the-art optimization algorithms. 
+### Hi, I'm Ali 👋
 
-I'm experienced in:
-- --> optimization methods and algorithms by using state-of-the-art machine learning frameworks such as Trax and Pytorch
-- --> software tools commonly used in photonics design, simulation, and data analysis, such as Lumerical/FDTD, Matlab, and Python
-- --> design and tape-out using layout platforms such as Ipkiss, Gdstk, Klayout
-- --> testing and measuring the silicon photonics fabricated devices
+PhD student in Electrical and Computer Engineering at Northwestern University, working with Prof. Mahdi Hosseini. I design and fabricate photonic integrated circuits and nanophotonic devices for quantum technologies, and study how rare-earth ions in thin films and crystals interact with light, aimed at quantum networks and memories.
 
-- I am working on two main repos as my research projects named 'Deep-Photonic-Network' and 'siphotonics'. They are private repos and just PAL members have access to them. However, they would be public in the near future.
-- 📫 How to reach me: aamiri20@ku.edu.tr
-<!--
-**ali-najjaramiri/ali-najjaramiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 **Currently working on:** rare-earth ions in thin-film lithium niobate and YSO, metasurfaces and cavities, surface acoustic waves, and silicon on quantum crystals
+- 🛠️ **Tools I use:** Python, MATLAB, Lumerical, Tidy3D, GDSFactory, KLayout, IPKISS, JAX/Trax and PyTorch
+- 🧠 **Also:** physics-informed machine learning for photonic design ([Deep Photonic Networks](https://doi.org/10.1038/s41467-024-45846-3), *Nature Communications* 2024)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 More about my research, publications and CV: **[ali-najjaramiri.github.io](https://ali-najjaramiri.github.io)**
+📫 Reach me at **aamiri@u.northwestern.edu**
