@@ -1,4 +1,4 @@
-### Hi, I'm Ali 👋
+### Hi, I'm Ali Najjar Amiri👋
 
 PhD student in Electrical and Computer Engineering at Northwestern University, working with Prof. Mahdi Hosseini. I design and fabricate photonic integrated circuits and nanophotonic devices for quantum technologies, and study how rare-earth ions in thin films and crystals interact with light, aimed at quantum networks and memories.
 
